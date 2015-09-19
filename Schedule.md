@@ -15,7 +15,7 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 
 **Activity:**
 
-Join our Slack at [oh-umm.slack.com](http://oh-umm.slack.com)
+Join our Slack at [umm-openhatch.slack.com](http://umm-openhatch.slack.com)
 
 Also, feel free visit on the official OpenHatch IRC by downloading an [IRC Client](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup) 
 or using Freenode #openhatch [IRC Online](http://webchat.freenode.net/?randomnick=1&channels=%23openhatch).      
