@@ -35,7 +35,12 @@ Git is a powerful version control language that allows distributed teams of deve
 Visit [Github](github.com) and create an account. Then get git installed using these [helpful instructions](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup).  Good to go? Make sure your neighbor and favorite text editor are ready, too. We will group up and start the mission!
 
 
-**Your Contributing Mission:**
+**Your Contributing Mission:**.
+
+>[Team One](https://github.com/umm-1/umm-1.github.io) 
+>[Team One](https://github.com/umm-1/umm-1.github.io) 
+>[Team One](https://github.com/umm-1/umm-1.github.io) 
+>[Team One](https://github.com/umm-1/umm-1.github.io) 
 
 We have generated 8 repositories: `https://github.com/umm-7/umm-7.github.io`. They are setup for our groups and each follow this naming style. If you are group seven, then its your lucky day. :)   Additionally, the live page view of your repository will follow the same convention `umm-7.github.io` and will display your groups' changes, once your group's fearless leader accepts.
 
