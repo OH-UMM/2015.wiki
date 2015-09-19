@@ -12,6 +12,8 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 [Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
+Slack at [OH-UMM.slack.com](oh-umm.slack.com)
+
 **Activity:**
 
 Use Freenode #openhatch IRC [Online](http://webchat.freenode.net/?randomnick=1&channels=%23openhatch).      
