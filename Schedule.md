@@ -59,7 +59,7 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 
 **Resources:**
 
-[What is Version Control?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/#/) (self guided version [here](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/self-guided.html#/))
+[What is Version Control?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/#/) (or [self guided version](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/self-guided.html#/))
 
 More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) often used in public repositories.
 
