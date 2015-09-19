@@ -49,7 +49,7 @@ Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Co
 * [Team 8](https://github.com/umm-8/umm-8.github.io)  
 
 
-We have generated 8 repositories: `https://github.com/umm-7/umm-7.github.io`. They are setup for our groups and each follow this naming style. If you are group seven, then its your lucky day. :)   Additionally, the live page view of your repository will follow the same convention `umm-7.github.io` and will display your groups' changes, once your group's fearless leader accepts.
+Download a local copy of the project, find and fix some bugs, and make pull requests, Then see the changes on the live website, linked at the top of your team's repository, once your group's team leader accepts.
 
 
 
