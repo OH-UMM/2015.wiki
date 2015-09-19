@@ -12,12 +12,13 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 [Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
-Slack at [oh-umm.slack.com](http://oh-umm.slack.com)
 
 **Activity:**
 
-Use Freenode #openhatch IRC [Online](http://webchat.freenode.net/?randomnick=1&channels=%23openhatch).      
-Or, feel free to install an IRC client for [your machine](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup).
+Join our Slack at [oh-umm.slack.com](http://oh-umm.slack.com)
+
+Also, feel free visit on the official OpenHatch IRC by downloading an [IRC Client](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup) 
+or using Freenode #openhatch [IRC Online](http://webchat.freenode.net/?randomnick=1&channels=%23openhatch).      
 
 
 ###11:30 am to Noon / Career Panel
