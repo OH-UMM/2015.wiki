@@ -1,4 +1,4 @@
-### Here are the projects for the Open Source workshop at UMM, Saturday Sept 13th:
+### Here are the projects for the Open Source workshop at UMM, Saturday Sept 26th, 2015:
 
 ### [FreeDOS Wiki](http://www.freedos.org/wiki/) cleanup
    * Language: no specific language required. 
