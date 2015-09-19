@@ -9,7 +9,7 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 
 [What is Open Source?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-open-source/self-guided.html#/)
 
-[Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and
+[Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and 
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
 
@@ -35,7 +35,8 @@ Git is a powerful version control language that allows distributed teams of deve
 
 Visit [Github](http://github.com) and create an account. Then get git installed using these helpful instructions for 
 [Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git),
-[Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git), or .  
+[OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git), or 
+[Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git).
 Good to go? Make sure your neighbor and favorite text editor are ready, too. We will group up and start the mission!
 
 
