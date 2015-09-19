@@ -32,7 +32,7 @@ Git is a powerful version control language that allows distributed teams of deve
 
 **Setup:**
 
-Visit [Github](github.com) and create an account. Then get git installed using these [helpful instructions](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup).  Good to go? Make sure your neighbor and favorite text editor are ready, too. We will group up and start the mission!
+Visit [Github](htp://github.com) and create an account. Then get git installed using these [helpful instructions](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup).  Good to go? Make sure your neighbor and favorite text editor are ready, too. We will group up and start the mission!
 
 
 **Your Contributing Mission:**.
