@@ -42,7 +42,7 @@ Good to go? Make sure your neighbor and favorite text editor are ready, too. We 
 
 **Your Contributing Mission:**.
 
-Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students) by forking your group's repository to your own account. 
+Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students) by forking your team's repository to your own account. 
 
 * [Team 1](https://github.com/umm-1/umm-1.github.io) 
 * [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
@@ -55,8 +55,6 @@ Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Co
 
 
 Download a local copy of the project, find and fix some bugs, and make pull requests, Then see the changes on the live website, linked at the top of your team's repository, once your group's team leader accepts.
-
-
 
 
 **Resources:**
