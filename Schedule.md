@@ -21,10 +21,10 @@ Also, feel free visit on the official OpenHatch IRC by downloading an [IRC Clien
 or using Freenode #openhatch [IRC Online](http://webchat.freenode.net/?randomnick=1&channels=%23openhatch).      
 
 
-###11:30 am to Noon / Career Panel
+###11:30 am to 12:15 / Career Panel
 A discussion panel between members of local industry and other individuals involved in the Open Source movement. 
 
-###Noon to 1:00 pm / Lunch Break
+###12:15 to 1:00 pm / Lunch Break
 Lunch will be provided. 
 
 ###1:00 pm to 2:00 pm/ Hands On Git
