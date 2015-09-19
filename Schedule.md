@@ -65,7 +65,7 @@ More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorial
 ###2:00 pm to 3:00 pm / Contribution Workshop
 Take time to look through existing projects, working on issues and contributing solutions. Project leads and mentors will be available to provide assistance throughout the workshop.
 
-Already have a plan? Great! Otherwise, find a friend to work with and check out our wiki's [Projects Page](https://github.com/OH-UMM/2015/wiki/Projects).
+Already have a plan? Great! Otherwise, find a friend to work with and check out our wiki's [[Projects Page |Projects]].
 
 
 ###3:00 pm to 3:30 pm / Break-Network!
