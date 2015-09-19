@@ -36,6 +36,9 @@ Visit [Github](github.com) and create an account. Then get git installed using t
 
 
 **Your Contributing Mission:**.
+
+Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students) by forking your group's repository to your own account. 
+
 * [Team 1](https://github.com/umm-1/umm-1.github.io) 
 * [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
 * [Team 3](https://github.com/umm-3/umm-3.github.io) - Noah Keitel
@@ -48,7 +51,7 @@ Visit [Github](github.com) and create an account. Then get git installed using t
 
 We have generated 8 repositories: `https://github.com/umm-7/umm-7.github.io`. They are setup for our groups and each follow this naming style. If you are group seven, then its your lucky day. :)   Additionally, the live page view of your repository will follow the same convention `umm-7.github.io` and will display your groups' changes, once your group's fearless leader accepts.
 
-Start by forking your group's repository to your own account. We'll walk help you though: [Misson Protocol](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students)
+
 
 
 **Resources:**
