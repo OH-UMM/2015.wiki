@@ -36,9 +36,14 @@ Visit [Github](github.com) and create an account. Then get git installed using t
 
 
 **Your Contributing Mission:**.
-* [Team One](https://github.com/umm-1/umm-1.github.io) 
-* [Team One](https://github.com/umm-1/umm-1.github.io) 
-* [Team One](https://github.com/umm-1/umm-1.github.io) 
+* [Team 1](https://github.com/umm-1/umm-1.github.io) 
+* [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
+* [Team 3](https://github.com/umm-3/umm-3.github.io) - Noah Keitel
+* [Team 4](https://github.com/umm-4/umm-4.github.io) - Elena Machkasova
+* [Team 5](https://github.com/umm-5/umm-5.github.io) 
+* [Team 6](https://github.com/umm-6/umm-6.github.io) 
+* [Team 7](https://github.com/umm-7/umm-7.github.io)
+* [Team 8](https://github.com/umm-8/umm-8.github.io)  
 
 
 We have generated 8 repositories: `https://github.com/umm-7/umm-7.github.io`. They are setup for our groups and each follow this naming style. If you are group seven, then its your lucky day. :)   Additionally, the live page view of your repository will follow the same convention `umm-7.github.io` and will display your groups' changes, once your group's fearless leader accepts.
