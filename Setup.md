@@ -34,7 +34,7 @@ Our suggestions:
 * Notepad++ on Windows
 * Smultron on OS X [(download)] (http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip download)
 * Sublime2 Version 2.0.2 (cross platform)[ (download)](http://www.sublimetext.com/2)
-* Atom (cross platform)[(download)] (https://atom.io/)
+* Atom (cross platform)[(download) ] (https://atom.io/)
 
 ## Success! 
 
