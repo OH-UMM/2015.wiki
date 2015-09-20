@@ -1,3 +1,9 @@
+## Goal #1: setup slack
+
+Slack is the communication tool (similar to a chat room, forum or IRC channel) that we will be using today.
+
+Join our Slack at [umm-openhatch.slack.com](umm-openhatch.slack.com)
+
 ## Goal #2: practice navigating from the command line
 
 Many of the tools of open source development are primarily used via the command line. Let's get some practice with navigating the computer from the command line.
