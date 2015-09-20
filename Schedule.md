@@ -7,8 +7,13 @@ When you're ready, feel free to start getting your machine ready. [[Setup Guide|
 ###11:00 am to 11:30 am / Introduction to Free Software Tools
 Aims to answer the question “What is Open Source?” and familiarize everyone with tools like IRC, issue trackers, mailing lists, and version control.
 
+**What is Open Source**
+
 [What is Open Source?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-open-source/self-guided.html#/)
 
+**Licenses/History/Ethics**
+
+**Communication in Open Source**
 [Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and 
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
