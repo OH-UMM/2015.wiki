@@ -20,9 +20,9 @@ Many of the tools of open source development are primarily used via the command 
 
 Git is a popular revision control system that is used by many open source projects. We'll use it during this workshop.
 
-* [[/Windows git|Windows]]
-* [[/OSX git|OS X]]
-* [[/Linux git|Linux]]
+* [Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git),
+* [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git), or 
+* [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git).
 
 ## Goal #4: practice using a plain text editor
 
