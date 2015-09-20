@@ -14,6 +14,7 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 **Licenses/History/Ethics**
 
 **Communication in Open Source**
+
 [Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and 
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
@@ -33,7 +34,7 @@ Git is a powerful version control language that allows distributed teams of deve
 
 **Setup:**
 
-Visit [Github](http://github.com) and create an account. Then get git installed using these helpful instructions for 
+Visit [Github](http://github.com) and create an account. Then get git installed and finish machine setup [[Setup Guide|Setup]].
 [Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git),
 [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git), or 
 [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git).
