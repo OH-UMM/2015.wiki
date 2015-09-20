@@ -48,7 +48,7 @@ Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Co
 * [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
 * [Team 3](https://github.com/umm-3/umm-3.github.io) - Noah Keitel
 * [Team 4](https://github.com/umm-4/umm-4.github.io) - Elena Machkasova
-* [Team 5](https://github.com/umm-5/umm-5.github.io) 
+* [Team 5](https://github.com/umm-5/umm-5.github.io) - Emma Sax
 * [Team 6](https://github.com/umm-6/umm-6.github.io) 
 * [Team 7](https://github.com/umm-7/umm-7.github.io)
 * [Team 8](https://github.com/umm-8/umm-8.github.io)  
