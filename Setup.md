@@ -32,7 +32,7 @@ Our suggestions:
 
 * gedit on Linux
 * Notepad++ on Windows
-* Smultron on OS X [Download](http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip download)
+* Smultron on OS X [(download)](http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip download)
 * Sublime2 & Atom are also
 
 ## Success! 
