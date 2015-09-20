@@ -24,6 +24,8 @@ Git is a popular revision control system that is used by many open source projec
 * [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git)
 * [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git)
 
+You'll also need to make a GitHub account if you don't already have one.
+
 ### Goal #4: practice using a plain text editor
 
 Make sure you know how to use a plain text editor. If you don't have experience using one of those, ask an instructor for help installing one.
