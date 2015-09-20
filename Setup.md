@@ -32,9 +32,10 @@ Our suggestions:
 
 * gedit on Linux
 * Notepad++ on Windows
-* Smultron on OS X [ (download)](http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip download){:target="_blank"}
-* Sublime2 Version 2.0.2 (cross platform)[ (download)](http://www.sublimetext.com/2){:target="_blank"}
-* Atom (cross platform)[ (download)] (https://atom.io/){:target="_blank"}
+* Smultron on OS X <a href="http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip" target="_blank">(download)</a>
+* Sublime2 Version 2.0.2 (cross platform)<a href="http://www.sublimetext.com/2" target="_blank">(download)</a>
+* Atom (cross platform)<a href="https://atom.io/" target="_blank">(download)</a>
+
 
 ### Success! 
 
