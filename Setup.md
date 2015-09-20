@@ -4,7 +4,7 @@ Slack is the communication tool (similar to a chat room, forum or IRC channel) t
 
 * Join our Slack at [umm-openhatch.slack.com](umm-openhatch.slack.com)
 
-You can also download the desktop client and/or mobile app!
+You can also download the Slack desktop client and/or mobile app!
 
 ### Goal #2: practice navigating from the command line
 
