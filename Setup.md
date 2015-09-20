@@ -53,4 +53,4 @@ Here are some things you can do once laptop setup is over:
 * Find and join an IRC channel for something you are interested in.
 ** on Freenode, try #ubuntu (the Linux distribution), #web (web development), #gsoc (Google Summer of Code)
 ** You can get a full list of Freenode's channels <a href="http://irc.netsplit.de/channels/?net=freenode" target="_blank"> (here)</a>
-* (Learn about Google Summer of Code)[https://developers.google.com/open-source/soc/] and (look at last year's accepted mentor projects)[http://www.google-melange.com/gsoc/projects/list/google/gsoc2013].
+* [Learn about Google Summer of Code](https://developers.google.com/open-source/soc/) and [look at last year's accepted mentor projects](http://www.google-melange.com/gsoc/projects/list/google/gsoc2013).
