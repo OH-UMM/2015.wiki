@@ -13,13 +13,6 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
 
-**Activity:**
-
-Join our Slack at [umm-openhatch.slack.com](http://umm-openhatch.slack.com)
-
-Also, feel free visit on the official OpenHatch IRC by downloading an [IRC Client](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup) 
-or using Freenode #openhatch [IRC Online](http://webchat.freenode.net/?randomnick=1&channels=%23openhatch).      
-
 
 ###11:30 am to 12:15 / Career Panel
 A discussion panel between members of local industry and other individuals involved in the Open Source movement. 
