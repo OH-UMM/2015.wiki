@@ -10,6 +10,8 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 [Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and 
 [Issue Trackers](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html#/16)
 
+Join our Slack at [umm-openhatch.slack.com](http://umm-openhatch.slack.com)
+
 
 
 ###11:30 am to 12:15 / Career Panel
