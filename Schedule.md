@@ -5,8 +5,6 @@ Meet your mentors and fellow students and enjoy some snacks.
 ###11:00 am to 11:30 am / Introduction to Free Software Tools
 Aims to answer the question “What is Open Source?” and familiarize everyone with tools like IRC, issue trackers, mailing lists, and version control.
 
-**Resources:**
-
 [What is Open Source?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-open-source/self-guided.html#/)
 
 [Mailing Lists, IRC](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), and 
