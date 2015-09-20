@@ -2,17 +2,17 @@
 
 Slack is the communication tool (similar to a chat room, forum or IRC channel) that we will be using today.
 
-Join our Slack at [umm-openhatch.slack.com](umm-openhatch.slack.com)
+* Join our Slack at [umm-openhatch.slack.com](umm-openhatch.slack.com)
 
-You can also download the desktop client and/or mobile app.
+You can also download the desktop client and/or mobile app!
 
 ## Goal #2: practice navigating from the command line
 
 Many of the tools of open source development are primarily used via the command line. Let's get some practice with navigating the computer from the command line.
 
-* [[/Windows command line|Windows]]
-* [[/OSX command line|OS X]]
-* [[/Linux command line|Linux]]
+* [Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_command_line)
+* [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_command_line)
+* [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_command_line)
 
 (Note:  If you want to use git on Windows, you'll need to use Git Bash, which operates with Linux commands.  So you may want to familiarize yourself with them.)
 
