@@ -1,4 +1,4 @@
-## Goal #1: setup slack
+### Goal #1: setup slack
 
 Slack is the communication tool (similar to a chat room, forum or IRC channel) that we will be using today.
 
@@ -6,7 +6,7 @@ Slack is the communication tool (similar to a chat room, forum or IRC channel) t
 
 You can also download the desktop client and/or mobile app!
 
-## Goal #2: practice navigating from the command line
+### Goal #2: practice navigating from the command line
 
 Many of the tools of open source development are primarily used via the command line. Let's get some practice with navigating the computer from the command line.
 
@@ -16,7 +16,7 @@ Many of the tools of open source development are primarily used via the command 
 
 (Note:  If you want to use git on Windows, you'll need to use Git Bash, which operates with Linux commands.  So you may want to familiarize yourself with them.)
 
-## Goal #3: install git
+### Goal #3: install git
 
 Git is a popular revision control system that is used by many open source projects. We'll use it during this workshop.
 
@@ -24,7 +24,7 @@ Git is a popular revision control system that is used by many open source projec
 * [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git)
 * [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git)
 
-## Goal #4: practice using a plain text editor
+### Goal #4: practice using a plain text editor
 
 Make sure you know how to use a plain text editor. If you don't have experience using one of those, ask an instructor for help installing one.
 
@@ -36,7 +36,7 @@ Our suggestions:
 * Sublime2 Version 2.0.2 (cross platform)[ (download)](http://www.sublimetext.com/2)
 * Atom (cross platform)[ (download)] (https://atom.io/)
 
-## Success! 
+### Success! 
 
 You are done with laptop setup!
 
@@ -44,7 +44,7 @@ You are done with laptop setup!
 
 Take a break, stretch, meet some neighbors, and ask the staff if you have any questions about this material.
 
-## Bonus material 
+### Bonus material 
 
 Here are some things you can do once laptop setup is over:
 
