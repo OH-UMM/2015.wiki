@@ -32,16 +32,16 @@ Our suggestions:
 
 * gedit on Linux
 * Notepad++ on Windows
-* Smultron on OS X <a href="http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip" target="_blank">(download)</a>
-* Sublime2 Version 2.0.2 (cross platform)<a href="http://www.sublimetext.com/2" target="_blank">(download)</a>
-* Atom (cross platform)<a href="https://atom.io/" target="_blank">(download)</a>
+* Smultron on OS X <a href="http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip" target="_blank"> (download)</a>
+* Sublime2 Version 2.0.2 (cross platform) <a href="http://www.sublimetext.com/2" target="_blank">(download)</a>
+* Atom (cross platform)<a href="https://atom.io/" target="_blank"> (download)</a>
 
 
 ### Success! 
 
 You are done with laptop setup!
 
-[[File:Party.png|125px]]
+![Hooray! You made it!](https://openhatch.org/w/images/e/e5/Party.png)
 
 Take a break, stretch, meet some neighbors, and ask the staff if you have any questions about this material.
 
