@@ -21,8 +21,8 @@ Many of the tools of open source development are primarily used via the command 
 Git is a popular revision control system that is used by many open source projects. We'll use it during this workshop.
 
 * [Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git),
-* [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git), or 
-* [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git).
+* [OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git)
+* [Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git)
 
 ## Goal #4: practice using a plain text editor
 
@@ -32,7 +32,8 @@ Our suggestions:
 
 * gedit on Linux
 * Notepad++ on Windows
-* Smultron on OS X ([http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip download])
+* Smultron on OS X [Download](http://downloads.sourceforge.net/project/smultron/smultron/3.6b1/Smultron-3.6b1.zip download)
+* Sublime2 & Atom are also
 
 ## Success! 
 
