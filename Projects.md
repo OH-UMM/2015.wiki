@@ -49,6 +49,11 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 2.  [Making a mockup of the time variable](https://github.com/shaunagm/WelcomeBot/issues/33) - This is a good issue if you want to learn more about how unit testing works in python.
 3.  These two issues need to be reproduced: [spacing issue](https://github.com/shaunagm/WelcomeBot/issues/26) and ["connection reset by peer"](https://github.com/shaunagm/WelcomeBot/issues/27)
 
+### [Hubstats](https://github.com/emmasax1/hubstats)
+   * Language: Ruby (Ruby on Rails)
+   * Mentors: Emma Sax
+   * Description: ...
+
 ### Looking for more projects? Not sure where to start? Here are some more resources:
 
 [Finding A Project](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Finding_a_Project)
