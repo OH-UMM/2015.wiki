@@ -2,7 +2,7 @@
 ###10:30 am to 11 am / Introductions - And Snacks!
 Meet your mentors and fellow students and enjoy some snacks.
 
-When you're ready, feel start getting your machine ready. [[Setup Guide|Setup]]
+When you're ready, feel free to start getting your machine ready. [[Setup Guide|Setup]]
 
 ###11:00 am to 11:30 am / Introduction to Free Software Tools
 Aims to answer the question “What is Open Source?” and familiarize everyone with tools like IRC, issue trackers, mailing lists, and version control.
