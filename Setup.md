@@ -2,7 +2,7 @@
 
 Slack is the communication tool (similar to a chat room, forum or IRC channel) that we will be using today.
 
-* Join our Slack at [umm-openhatch.slack.com](http://umm-openhatch.slack.com)
+* Join our Slack at [umm-openhatch.slack.com](https://umm-openhatch.slack.com/messages/@slackbot/)
 
 You can also download the Slack desktop client and/or mobile app!
 
