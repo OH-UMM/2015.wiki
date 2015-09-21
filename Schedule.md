@@ -59,7 +59,7 @@ Start [practicing git](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Pr
 Download a local copy of the project, find and fix some bugs, and make pull requests, Then see the changes on the live website, linked at the top of your team's repository, once your group's team leader accepts.
 
 
-**Resources:**
+**Presentation Resources:**
 
 [What is Version Control?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/#/) (or [self guided version](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/self-guided.html#/))
 
