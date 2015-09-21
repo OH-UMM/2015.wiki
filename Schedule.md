@@ -31,21 +31,8 @@ Lunch will be provided.
 ###1:00 pm to 2:00 pm/ Hands On Git
 Git is a powerful version control language that allows distributed teams of developers to collaborate on large software projects. This brief workshop will introduce students to the use of this tool.
 
-
-**Setup:**
-
-Visit [Github](http://github.com) and create an account. Then get git installed 
-[Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git),
-[OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git), or 
-[Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git) (or see [[Setup Guide|Setup]]).
-
-Good to go? Make sure your neighbor and favorite text editor are ready, too. We will group up and start the mission!
-
-
-**Your Contributing Mission:**.
-
-Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students) by forking your team's repository to your own account. 
-
+**Make teams:**
+To get started, group up
 * [Team 1](https://github.com/umm-1/umm-1.github.io) 
 * [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
 * [Team 3](https://github.com/umm-3/umm-3.github.io) - Noah Keitel
@@ -55,6 +42,18 @@ Join a team and start [practicing git](https://openhatch.org/wiki/Open_Source_Co
 * [Team 7](https://github.com/umm-7/umm-7.github.io)
 * [Team 8](https://github.com/umm-8/umm-8.github.io)  
 
+**Setup:**
+
+Visit [Github](http://github.com) and create an account. Then get git installed 
+[Windows](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Windows_git),
+[OS X](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/OSX_git), or 
+[Linux](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup/Linux_git) (or see [[Setup Guide|Setup]]).
+
+Good to go? Make sure your neighbor and favorite text editor are ready, too. Now you are ready to start the mission!
+
+**Mission:**
+
+Start [practicing git](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students) by forking your team's repository to your own account. 
 
 Download a local copy of the project, find and fix some bugs, and make pull requests, Then see the changes on the live website, linked at the top of your team's repository, once your group's team leader accepts.
 
