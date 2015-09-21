@@ -32,9 +32,10 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 
 
 ### [Hubstats](https://github.com/emmasax1/hubstats)
-   * Language: Ruby (Ruby on Rails)
+   * Language: Ruby (on Rails)
    * Mentors: Emma Sax
-   * Description: ...
+   * Description: Hubstats is a [Ruby on Rails engine](http://guides.rubyonrails.org/engines.html) that can be used to track GitHub pull requests, comments, merges, teams, users, and repositories. It connects to GitHub via [GitHub webhooks](https://developer.github.com/webhooks/). The company [Sport Ngin](http://www.sportngin.com/) is currently maintaining and using Hubstats to track their development workflow.
+   * To Do: When we change a user's team on GitHub, the data on Hubstats (number of pull requests, comments, developers, etc) is also changed; we want any old data to stay the same (as if the user's team wasn't changed). Only new data should reflect the user's team change. A more detailed reflection of the work to be done can be seen [here](https://github.com/emmasax1/hubstats/issues). It's okay if some of the terminology in the issues are unfamiliar, we will explain as we go!
 
 ### Looking for more projects? Not sure where to start? Here are some more resources:
 
