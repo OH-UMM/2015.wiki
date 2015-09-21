@@ -63,7 +63,7 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 
 * [What is Version Control?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/#/) (or [self guided version](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/self-guided.html#/))
 
-* [GitHub Workflow](https://guides.github.com/introduction/flow/)> We will actually be using forking workflow, which is slightly different, but this is a good visual guide.
+* [GitHub Workflow](https://guides.github.com/introduction/flow/) We will actually be using forking workflow, which is slightly different, but this is a good visual guide.
 
 * More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) often used in public repositories.
 
