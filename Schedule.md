@@ -32,7 +32,8 @@ Lunch will be provided.
 Git is a powerful version control language that allows distributed teams of developers to collaborate on large software projects. This brief workshop will introduce students to the use of this tool.
 
 **Make teams:**
-To get started, group up
+
+To get started, find one of our mentors and form a team:
 * [Team 1](https://github.com/umm-1/umm-1.github.io) 
 * [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
 * [Team 3](https://github.com/umm-3/umm-3.github.io) - Noah Keitel
