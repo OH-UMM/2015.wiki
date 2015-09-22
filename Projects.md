@@ -25,6 +25,24 @@
    * Description: Hubstats is a [Ruby on Rails engine](http://guides.rubyonrails.org/engines.html) that can be used to track GitHub pull requests, comments, merges, teams, users, and repositories. It connects to GitHub via [GitHub webhooks](https://developer.github.com/webhooks/). The company [Sport Ngin](http://www.sportngin.com/) is currently maintaining and using [Hubstats](https://github.com/sportngin/hubstats) to track their development workflow.
    * To Do: When we change a user's team on GitHub, the data on Hubstats (number of pull requests, comments, developers, etc) is also changed; we want old data counts to stay the same (since the user's team isn't changed in the past, only the present and future). Only new data should reflect the user's team change. A more detailed reflection of the work to be done can be seen [here](https://github.com/emmasax1/hubstats/issues). It's okay if some of the terminology in the issues are unfamiliar, we will explain as we go!
 
+### [Midje Clojure testing framework](https://github.com/marick/Midje)
+   * Language: Clojure
+   * Mentors: Nic McPhee
+   * Description: Midje is a nifty and widely used Clojure testing framework. The Github project has over 60 open issues, several of which we could attempt to address or at least clarify. Some of these are requests for documentation and would require little programming, while others would require digging into the guts of Midje and doing some coding.
+      * Some documentation issues: [283](https://github.com/marick/Midje/issues/283), [327](https://github.com/marick/Midje/issues/327), [326](https://github.com/marick/Midje/issues/326), [234](https://github.com/marick/Midje/issues/234)
+      * Some hopefully simple bugs/fixes/improvements: [308](https://github.com/marick/Midje/issues/308) 
+      * Some requests for better error messages: [300](https://github.com/marick/Midje/issues/300), [298](https://github.com/marick/Midje/issues/298), [302](https://github.com/marick/Midje/issues/302), 
+
+### [Simple genetic programming system](https://github.com/NicMcPhee/simple-symbolic-regression-clojure)
+   * Language: Clojure
+   * Mentors: Nic McPhee
+   * Description: This is a simple system for evolving programs to approximate a set of data points. Currently the interpreter only supports basic arithmetic functions (+, -, *, /), which limits the kinds of things we can evolve. It would be nice to add some additional functions to the interpreter, which are described in [a set of related issues](https://github.com/NicMcPhee/simple-symbolic-regression-clojure/issues), each of which would be fairly easy to implement.
+
+### [JES](https://github.com/gatech-csl/jes)
+   * Language: Python (with some Java depending on the issue)
+   * Mentors: ? (Could be KK or Nic?)
+   * Description: JES (Jython Environment for Students) is the programming environment we use in CSci 1201. It's now an open source project on Github, so we could contribute by trying to address (or even just replicate) some bugs (e.g., [issue 75](https://github.com/gatech-csl/jes/issues/75)). There are a lot of issues there, many of which are old bug reports from when the project was on the now defunct Google Code, and I suspect that many of them have changed or just don't make sense anymore. If we could help clean up some of that historical cruft that would be a nice contribution.
+
 ### Looking for more projects? Not sure where to start? Here are some more resources:
 
 [Finding A Project](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Finding_a_Project)
