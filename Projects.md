@@ -1,35 +1,17 @@
 ### Here are the projects for the Open Source workshop at UMM, Saturday Sept 26th, 2015:
 
-### [FreeDOS Wiki](http://www.freedos.org/wiki/) cleanup
-   * Language: no specific language required. 
-   * Mentor: Jim Hall
-   * Description: The FreeDOS website has a bunch of Technical Notes that were originally saved from emails directly into text files. I prefer to move these into the FreeDOS Wiki where they can be more useful. The Technical Notes will need to be wiki-ized (i.e. editing, so they are short articles instead of long emails). There are 327 Technical Notes, but not all of them will make it into the FreeDOS Wiki. For each Technical Note, we'll need to read through the note, see if there's a topic about it already in the wiki - if not, we might create one based on the Technical Note. 
-   * See [http://www.freedos.org/wiki/index.php/Technotes](http://www.freedos.org/wiki/index.php/Technotes)
+### [GNU Robots](http://www.gnu.org/software/gnurobots/)
+   * Language: Scheme (back-end written in C)
+   * Mentors: Jim Hall
+   * Description: GNU Robots is a simulation game where you write a program for a little robot, then let him loose inside a game grid. Your robot will need to pick up as many prizes as possible, while collecting energy and avoiding baddies. The robot program in written in Scheme.
+1. **LISP or Scheme programming.** When I wrote GNU Robots, I provided only a few simple demo robot programs, and they weren't very smart. Another developer (Kyle) contributed two other demo robot programs: greedy.scm and mapper.scm. Let's write some better demo robot programs, robots that better demonstrate how to explore the space. Requires knowing Scheme, although a beginner knowledge should be sufficient.
+2. **Some graphics experience, no programming.** The game graphics are implemented as separate 16x16 XPM graphic images. These were very basic images that Eric, Tom, and I quickly put together, and always meant to fix later, but never did. If you know the GIMP or Photoshop, let's create some new XPM graphics.
+3. **Documentation; programming experience helpful but not required.** The Robots-HOWTO documentation is not very easy to read. I wrote it over lunch one day when I was getting ready to make a new release. Let's improve the Robots-HOWTO so it is more helpful to people who want to built GNU Robots, and those who want to write robot programs for it.
 
-### FreeDOS News page
-   * Language: PHP
-   * Mentor: Jim Hall, Alex Jarvis
-   * Description: moving off the old code, and promoting the new News code as the basis of the front page news feed. This will require some refactoring of the existing News code, since it's a little kludgy. It's not very big code (it just displays a news feed, using MagpieRSS as the RSS aggregator) and should be do-able within an hour. The FreeDOS News page should display a feed of all news items from the SourceForge project news RSS, at [http://sourceforge.net/p/freedos/news/feed](http://sourceforge.net/p/freedos/news/feed). The SourceForge RSS links back to items in the SourceForge news system (no surprise there) but I prefer to have the FreeDOS News page link back to items on the FreeDOS News page. For example, rather than having a FreeDOS News item link to [http://sourceforge.net/p/freedos/news/2014/09/carbonos-based-on-freedos](http://sourceforge.net/p/freedos/news/2014/09/carbonos-based-on-freedos) it should link to something like [http://www.freedos.org/news/?item=2014/09/carbonos-based-on-freedos](http://www.freedos.org/news/?item=2014/09/carbonos-based-on-freedos)
-I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/news/rss.php](http://www.freedos.org/news/rss.php) but it was a quick effort, and I never went back to completely update the FreeDOS News page to use the new code. I'm still using a kludge mix of old and new code, so FreeDOS News items aren't actually linking back to the FreeDOS News page.
-   * See [http://www.freedos.org/wiki/index.php/Newsitems](http://www.freedos.org/wiki/index.php/Newsitems)
-
-### [Senetgame](http://sourceforge.net/projects/senetgame/) (GNU GPL).
-   * Language: Java (but item 4 is a possible artistic contribution; no language required)
-   * Mentor: Elena Machkasova (suggested by Jim Hall), Alex Jarvis
-   * Description: some known bugs/enhancements include: 
-
-1. [Fix the build.](https://github.com/OH-UMM/OH-UMM/issues/2)
-
-2. [Remove the dependency to switch between menu and game.](https://github.com/OH-UMM/OH-UMM/issues/3)
-
-3. [Update the program to use completely Free audio files.](https://github.com/OH-UMM/OH-UMM/issues/4)
-
-4. [Update images.](https://github.com/OH-UMM/OH-UMM/issues/5)
-
-5. [Add different themes.](https://github.com/OH-UMM/OH-UMM/issues/6)
-
-6. [Add achievements.](https://github.com/OH-UMM/OH-UMM/issues/7)
-
+### [Atomic Tanks](http://atanks.sourceforge.net/)
+   * Language: C
+   * Mentors: Jim Hall
+   * Description: Atomic Tanks is a tank battle game where you use a variety of odd weapons to annihilate your opponents. 
 
 ### [Hubstats](https://github.com/emmasax1/hubstats)
    * Language: Ruby (on Rails)
