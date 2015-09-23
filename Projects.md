@@ -43,6 +43,15 @@
    * Mentors: ? (Could be KK or Nic?)
    * Description: JES (Jython Environment for Students) is the programming environment we use in CSci 1201. It's now an open source project on Github, so we could contribute by trying to address (or even just replicate) some bugs (e.g., [issue 75](https://github.com/gatech-csl/jes/issues/75)). There are a lot of issues there, many of which are old bug reports from when the project was on the now defunct Google Code, and I suspect that many of them have changed or just don't make sense anymore. If we could help clean up some of that historical cruft that would be a nice contribution.
 
+### [UMM Floppy Disk Choir](https://github.com/dstelljes/umm-floppy-choir)
+   * Language: Arduino C, and possibly java and/or javascript.
+   * Mentors: Henry Fellows
+   * Description: We're making a [floppy drive choir](https://www.youtube.com/watch?v=cM_sAxrAu7Q) so we can put something more interesting in the CSCI division case. The plan is for fourteen floppy drives with two hard disks to add a bit more range. We just started a few weeks ago, but we've managed to make a lot of progress.
+   * Project ideas:
+1. **Arduino C** We need to get a basic demonstration system going; improvements need to be made to the existing code to get us to a point where we can test a few floppy drives at once.
+2. **Some Systems experience** There isn't a high-level design for the entire system yet. Choosing what tools and what design patterns we should use isn't trivial.
+3. **Hardware stuff** We need to make the cabling and test all of the floppy drives. It would also be useful to demonstrate that we can manipulate the hard disks in useful ways.
+
 ### Looking for more projects? Not sure where to start? Here are some more resources:
 
 [Finding A Project](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Finding_a_Project)
