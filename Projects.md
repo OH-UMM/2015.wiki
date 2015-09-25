@@ -52,6 +52,33 @@
 2. **Some Systems experience** There isn't a high-level design for the entire system yet. Choosing what tools and what design patterns we should use isn't trivial.
 3. **Hardware stuff** We need to make the cabling and test all of the floppy drives. It would also be useful to demonstrate that we can manipulate the hard disks in useful ways.
 
+### Bot/drone controllers
+
+This is a continuation of the drone project from last year, but there's no requirement that you worked on it last year to work on it this year. This a bot/drone control project set up with [generator-ng-poly](https://github.com/dustinspecker/generator-ng-poly).
+
+ - Bots: ARDrone (continued from last year), Ollie
+ - Controllers: Keyboard and possibly a Leap Motion and/or Myo controller
+
+This project will include the use of:
+
+ * Jade (Template Engine)
+ * AngularJS
+ * SCSS
+ * ES6 (ES2015) (Compiled with Babel.js)
+ * NodeJS
+ * Express
+ * Cylon.js (controlling the bots)
+ * Angular-Material (UI)
+ * Mocha-Chai (Testing)
+
+Potential teams for this project:
+
+ * UI Design (using Angular-Material)
+ * Controller/Service Development
+ * Server/API Integration with Cylon.js
+ * Testing (if we have a lot of people interested in this project)
+ * Possibly a Leap Motion and/or Myo team
+
 ### Looking for more projects? Not sure where to start? Here are some more resources:
 
 [Finding A Project](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Finding_a_Project)
