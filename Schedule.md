@@ -1,3 +1,4 @@
+_All events are in Sci 3650, which is right above the CSci lab._
 
 ###10:30 am to 11 am / Introductions - And Snacks!
 Meet your mentors and fellow students and enjoy some snacks.
