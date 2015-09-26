@@ -70,7 +70,7 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 
 ###1:45pm to 2:00 pm / Project Introductions
 Mentors introduce their projects! 
-* [[Projects Page |Projects]].
+* [[Projects Page |Projects]]
 
 ###2:00 pm to 3:00 pm / Contribution Workshop
 Take time to look through existing projects, working on issues and contributing solutions. Project leads and mentors will be available to provide assistance throughout the workshop.
