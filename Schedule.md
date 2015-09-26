@@ -65,12 +65,12 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 
 
 **Presentation Resources:**
+* [Github Glossary](https://help.github.com/articles/github-glossary/)
+* More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) that is often used in public repositories.
 
-* [What is Version Control?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/#/) (or [self guided version](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-version-control/self-guided.html#/))
+* [GitHub Workflow](https://guides.github.com/introduction/flow/).   We will be using a variation of this workflow, but this is a neat visual guide of some of the steps that you will be taking today.
 
-* [GitHub Workflow](https://guides.github.com/introduction/flow/).   We will be using a variation of this workflow, called the forking workflow, but this is a good visual guide of the steps that you will be taking today.
 
-* More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) often used in public repositories.
 
 ###1:45pm to 2:00 pm / Project Introductions
 Mentors introduce their projects! 
