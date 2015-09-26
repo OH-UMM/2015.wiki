@@ -68,7 +68,7 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 * [Github Glossary](https://help.github.com/articles/github-glossary/)
 * More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) that is often used in public repositories.
 
-* [GitHub Workflow](https://guides.github.com/introduction/flow/).   We will be using a variation of this workflow, but this is a neat visual guide of some of the steps that you will be taking today.
+* We will be using a variation of [this workflow](https://guides.github.com/introduction/flow/), but this is a neat visual guide of some of the steps that you will be taking today.
 
 
 
