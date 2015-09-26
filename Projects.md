@@ -40,7 +40,7 @@
 
 ### [JES](https://github.com/gatech-csl/jes)
    * Language: Python (with some Java depending on the issue)
-   * Mentors: ? (Could be KK or Nic?)
+   * Mentors: Kristin Lamberty, Nic McPhee
    * Description: JES (Jython Environment for Students) is the programming environment we use in CSci 1201. It's now an open source project on Github, so we could contribute by trying to address (or even just replicate) some bugs (e.g., [issue 75](https://github.com/gatech-csl/jes/issues/75)). There are a lot of issues there, many of which are old bug reports from when the project was on the now defunct Google Code, and I suspect that many of them have changed or just don't make sense anymore. If we could help clean up some of that historical cruft that would be a nice contribution.
 
 ### [UMM Floppy Disk Choir](https://github.com/dstelljes/umm-floppy-choir)
