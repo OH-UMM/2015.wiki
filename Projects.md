@@ -52,7 +52,7 @@
       2. **Frontend web development experience helpful.** Work on the web-based interface for controlling the choir. HTML/CSS/Socket.io/Knockout?
       3. **Programming experience necessary.** Design and build the server software to run on the Raspberry Pi. Figure out a data structure for storing music and how to send it to the Arduino.
 
-### Bot/drone controllers
+### [Bot/drone controllers](https://github.com/ngdrones/ngdrones)
 
 This is a continuation of the drone project from last year, but there's no requirement that you worked on it last year to work on it this year. This a bot/drone control project set up with [generator-ng-poly](https://github.com/dustinspecker/generator-ng-poly).
 
