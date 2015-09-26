@@ -31,7 +31,7 @@ A discussion panel between members of local industry and other individuals invol
 ###12:15 to 1:00 pm / Lunch Break
 Lunch will be provided. 
 
-###1:00 pm to 1:45 pm/ Hands On Git
+###1:00 pm to 2:00 pm/ Hands On Git
 Git is a powerful version control language that allows distributed teams of developers to collaborate on large software projects. This brief workshop will introduce students to the use of this tool.
 
 [Intro to Git](http://oh-umm.github.io/2015/slides/intro-to-git.html#/0)
@@ -72,11 +72,10 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 
 
 
-###1:45pm to 2:00 pm / Project Introductions
+###2:00 pm to 3:00 pm / Contribution Workshop
 Mentors introduce their projects! 
 * [[Projects Page |Projects]]
 
-###2:00 pm to 3:00 pm / Contribution Workshop
 Take time to look through existing projects, working on issues and contributing solutions. Project leads and mentors will be available to provide assistance throughout the workshop.
 
 Already have a plan? Great! Otherwise, find a friend to work with and check out our wiki's [[Projects Page |Projects]].
