@@ -32,6 +32,8 @@ Lunch will be provided.
 ###1:00 pm to 1:45 pm/ Hands On Git
 Git is a powerful version control language that allows distributed teams of developers to collaborate on large software projects. This brief workshop will introduce students to the use of this tool.
 
+[Intro to Git](http://oh-umm.github.io/2015/slides/intro-to-git.html#/0)
+
 **Make teams:**
 
 To get started, find one of our mentors and form a team:
