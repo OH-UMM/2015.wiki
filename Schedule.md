@@ -29,7 +29,7 @@ A discussion panel between members of local industry and other individuals invol
 ###12:15 to 1:00 pm / Lunch Break
 Lunch will be provided. 
 
-###1:00 pm to 2:00 pm/ Hands On Git
+###1:00 pm to 1:45 pm/ Hands On Git
 Git is a powerful version control language that allows distributed teams of developers to collaborate on large software projects. This brief workshop will introduce students to the use of this tool.
 
 **Make teams:**
@@ -68,7 +68,8 @@ Download a local copy of the project, find and fix some bugs, and make pull requ
 
 * More Reading about the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) often used in public repositories.
 
-
+###1:45pm to 2:00 pm / Project Introductions
+Mentors introduce their projects and groups reform!
 
 ###2:00 pm to 3:00 pm / Contribution Workshop
 Take time to look through existing projects, working on issues and contributing solutions. Project leads and mentors will be available to provide assistance throughout the workshop.
