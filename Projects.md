@@ -27,7 +27,7 @@
 
 ### [Midje Clojure testing framework](https://github.com/marick/Midje)
    * Language: Clojure
-   * Mentors: Nic McPhee
+   * Mentors: Nic McPhee, Elena Machkasova
    * Description: Midje is a nifty and widely used Clojure testing framework. The Github project has over 60 open issues, several of which we could attempt to address or at least clarify. Some of these are requests for documentation and would require little programming, while others would require digging into the guts of Midje and doing some coding.
       * Some documentation issues: [283](https://github.com/marick/Midje/issues/283), [327](https://github.com/marick/Midje/issues/327), [326](https://github.com/marick/Midje/issues/326), [234](https://github.com/marick/Midje/issues/234)
       * Some hopefully simple bugs/fixes/improvements: [308](https://github.com/marick/Midje/issues/308) 
