@@ -10,7 +10,7 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 
 **What is Open Source**
 
-[What is Open Source?](http://openhatch.github.io/open-source-comes-to-campus/lessons/what-is-open-source/self-guided.html#/)
+[What is Open Source?](http://oh-umm.github.io/2015/slides/what-is-open-source.html#/)
 
 **Licenses/History/Ethics**
 
