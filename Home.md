@@ -10,6 +10,6 @@ Follow these commands:
 git remote add <name-of-remote> <url-of-remote>
 git remote -v (new remote should appear here)
 git fetch <name-of-remote>
-git pull upstream/master
-git merge upstream/master
+git pull <name-of-remote>/<name-of-your-branch>
+git merge <name-of-remote>/<name-of-your-branch>
 ```
