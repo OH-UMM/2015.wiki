@@ -14,6 +14,8 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 
 **Licenses/History/Ethics**
 
+[History/Use of Open Source](http://slides.com/devlitzi/umm-oh)
+
 **Communication in Open Source**
 
 [Mailing Lists](http://openhatch.github.io/open-source-comes-to-campus/lessons/comm-tools/self-guided.html), [Slack](https://slack.com/), and 
