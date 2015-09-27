@@ -39,14 +39,14 @@ Git is a powerful version control language that allows distributed teams of deve
 **Make teams:**
 
 To get started, find one of our mentors and form a team:
-* [Team 1](https://github.com/umm-1/umm-1.github.io) - Nic McPhee
-* [Team 2](https://github.com/umm-2/umm-2.github.io) - KK Lamberty
-* [Team 3](https://github.com/umm-3/umm-3.github.io) - Noah Keitel
-* [Team 4](https://github.com/umm-4/umm-4.github.io) - Elena Machkasova
-* [Team 5](https://github.com/umm-5/umm-5.github.io) - Emma Sax
-* [Team 6](https://github.com/umm-6/umm-6.github.io) - Aaron Lemmon
-* [Team 7](https://github.com/umm-7/umm-7.github.io) - Chase Ottomoeller
-* [Team 8](https://github.com/umm-8/umm-8.github.io) - Dan Flies
+* [Team 1](https://github.com/OH-UMM/umm-1.github.io) - Nic McPhee
+* [Team 2](https://github.com/OH-UMM/umm-2.github.io) - KK Lamberty
+* [Team 3](https://github.com/OH-UMM/umm-3.github.io) - Noah Keitel
+* [Team 4](https://github.com/OH-UMM/umm-4.github.io) - Elena Machkasova
+* [Team 5](https://github.com/OH-UMM/umm-5.github.io) - Emma Sax
+* [Team 6](https://github.com/OH-UMM/umm-6.github.io) - Aaron Lemmon
+* [Team 7](https://github.com/OH-UMM/umm-7.github.io) - Chase Ottomoeller
+* [Team 8](https://github.com/OH-UMM/umm-8.github.io) - Dan Flies
 
 **Setup:**
 
