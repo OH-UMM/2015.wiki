@@ -23,8 +23,6 @@ Aims to answer the question “What is Open Source?” and familiarize everyone 
 
 Join our Slack at [umm-openhatch.slack.com](http://umm-openhatch.slack.com)
 
-
-
 ###11:30 am to 12:15 / Career Panel
 A discussion panel between members of local industry and other individuals involved in the Open Source movement. 
 
@@ -35,6 +33,8 @@ Lunch will be provided.
 Git is a powerful version control language that allows distributed teams of developers to collaborate on large software projects. This brief workshop will introduce students to the use of this tool.
 
 [Intro to Git](http://oh-umm.github.io/2015/slides/intro-to-git.html#/0)
+
+For a more detailed explanation of Git concepts and using Git in the terminal, look [[here|Helpful Git Information]].
 
 **Make teams:**
 
